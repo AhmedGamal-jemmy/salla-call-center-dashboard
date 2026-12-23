@@ -1,6 +1,6 @@
 # Salla Call Center Dashboard — Power BI
 
-An operations dashboard for a call center, built in Power BI on real company data from Salla (Saudi Arabia). The source data arrived as CSV files; the report is built on a related data model with DAX measures rather than a single flat table.
+A (dynamic) operations dashboard for a call center, built in Power BI on real company data from Salla (Saudi Arabia). The source data arrived as CSV files; the report is built on a related data model with DAX measures rather than a single flat table.
 
 
 ## What it answers
@@ -42,6 +42,10 @@ Calls handled and calls offered per agent, average ASA by agent, calls handled w
 - DAX measures for handled calls, abandon rate, answer rate, average ASA and service level against a target
 - Project, agent and month slicers that filter every page from the model
 - Agent-level rating logic that classifies each agent's service level as Excellent or Good
+
+## Data cleaning
+
+The source data went through a cleaning step before modelling, so the measures are built on consistent names, types and categories.
 
 ## Files
 
